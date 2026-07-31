@@ -2,19 +2,19 @@
 
 ###
 
-<p data-importer="text" align="left">Tenho 16 anos sou estudante do Ensino Médio Integrado a Téc. Informática para Internet no Instituto Federal Catarinense</p>
+<p data-importer="text" align="left">Tenho 17 anos sou estudante do Ensino Médio Integrado a Téc. Informática para Internet no Instituto Federal Catarinense</p>
 
 ###
 
-<h2 data-importer="text" align="left">Sobre mim:</h2>
+<h2 data-importer="text" align="left">👾 Sobre mim:</h2>
 
 ###
 
-<p data-importer="text" align="left">🎨 Faço design visual como pôsteres e fotografia <br> 👨‍💻 Trabalho full-stack, mas aproveito mais meu tempo fazendo front-end</p>
+<p data-importer="text" align="left">🎨 Faço design visual como pôsteres e fotografia! <br> 👨‍💻 Trabalho full-stack, mas aproveito mais meu tempo fazendo front-end <br> 🎲 No tempo livre mestro e jogo RPG como hobby!</p>
 
 ###
 
-<h2 data-importer="text" align="left">Principais Linguagens:</h2>
+<h2 data-importer="text" align="left">🤖 Principais Linguagens:</h2>
 
 ###
 
