@@ -1,16 +1,30 @@
-## Hi there 👋
+<h1 data-importer="text" align="left">🖥️ Miguel Amorim</h1>
 
-<!--
-**migss123/migss123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+###
 
-Here are some ideas to get you started:
+<p data-importer="text" align="left">Tenho 16 anos sou estudante do Ensino Médio Integrado a Téc. Informática para Internet no Instituto Federal Catarinense</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###
+
+<h2 data-importer="text" align="left">Sobre mim:</h2>
+
+###
+
+<p data-importer="text" align="left">🎨 Faço design visual como pôsteres e fotografia <br> 👨‍💻 Trabalho full-stack, mas aproveito mais meu tempo fazendo front-end</p>
+
+###
+
+<h2 data-importer="text" align="left">Principais Linguagens:</h2>
+
+###
+
+<div data-importer="techs" align="left">
+  <img src="https://camo.githubusercontent.com/822fcc8df1633008d599cfe1c3a85e7d15374fa6d9b08e3262e04106b4ea44b0/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f64657669636f6e732f64657669636f6e406ca61746573742f69636f6e732f68746d6c352f68746d6c352d6f726967696e616c2e737667" height="40" alt="html logo"/>
+  <img width="12" />
+  <img src="https://camo.githubusercontent.com/35ac0694790ddda21ada952700c09d2995ea90b8cb37857f52aa63041a131959/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f64657669636f6e732f64657669636f6e406c61746573742f69636f6e732f637373332f637373332d6f726967696e616c2e737667" height="40" alt="css logo"  />
+  <img width="12" />
+  <img src="https://camo.githubusercontent.com/5f9c88ee1da6ce5f954b5aa4902bdd20438598c332b6c71e405e4c2acc731176/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f64657669636f6e732f64657669636f6e406c61746573742f69636f6e732f6a6176617363726970742f6a6176617363726970742d6f726967696e616c2e737667" height="40" alt="javascript logo"  />
+  <img width="12" />
+</div>
+
+###
