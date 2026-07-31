@@ -17,6 +17,7 @@
 <h2 data-importer="text" align="left">🤖 Principais Linguagens:</h2>
 
 ###
+###
 
 <div data-importer="techs" align="left">
   <img src="https://camo.githubusercontent.com/822fcc8df1633008d599cfe1c3a85e7d15374fa6d9b08e3262e04106b4ea44b0/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f64657669636f6e732f64657669636f6e406c61746573742f69636f6e732f68746d6c352f68746d6c352d6f726967696e616c2e737667" height="40" alt="html logo"/>
